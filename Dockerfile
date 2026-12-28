@@ -50,10 +50,9 @@ WORKDIR /app
 # Copy your project files to the container
 COPY . /app
 
-RUN pip3 install virtualenv && \
-    . venv/bin/activate && \
-    pip install --upgrade setuptools && \
-    pip install -r requirements.txt 
+RUN python3 -m pip install poetry==2.2.1 && \
+    poetry config virtualenvs.create false && \
+    poetry install --no-interaction
 
 RUN sh service/tools/start_kv_service_sdk.sh
 

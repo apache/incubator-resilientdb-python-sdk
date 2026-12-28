@@ -1,27 +1,17 @@
 # ResilientDB SDK
 
-## Check Python is up-to-date (3.9+)
-`$ python3 --version`
+## First-time setup
 
-If your Python version number is too low you may encounter type hinting issues when attempting to run the code. You can use a Python virtual environment, as shown below.
+Install [Poetry](https://python-poetry.org/docs/#installation) and run these commands from the repository root. Hermit downloads Python 3.10 on first use. The pinned pysha3 dependency requires Python below 3.11.
 
-## First-time set up
+```sh
+poetry env use "$PWD/bin/python3"
+poetry install
+```
 
-`$ sh INSTALL.sh`
-
-`$ python3.10 -m venv venv`
-
-`$ source venv/bin/activate`
-
-`$ pip install -r requirements.txt`
-
-The correct Python configuration is needed for transaction validation.
+For the local services, run `bash INSTALL.sh` on Ubuntu and activate the environment in each shell with `eval "$(poetry env activate)"`.
 
 ## Running KV service
-
-If your virtual environment is not already active:
-
-`$ source venv/bin/activate`
 
 Run the script to start 4 local nodes
 

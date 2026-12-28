@@ -1,0 +1,9 @@
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.11"
+cryptoconditions = "0.8.1"
+pysha3 = "1.0.2"
+python-rapidjson = "1.8"
+requests = "2.28.1"
