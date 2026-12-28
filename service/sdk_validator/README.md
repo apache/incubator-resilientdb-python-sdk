@@ -1,11 +1,8 @@
 # resdb validator code in python
 
 ## Requirements
-- python3.9+
-- get the python version from `$ python3 --version`
-- `$ python3 -m venv venv`
-- `$ source venv/bin/activate`
-- `$ pip install -r requirements.txt`
+Follow the [SDK setup](../../README.md#first-time-setup) from the repository root.
+
 ## entrypoint
 `validator.py`
     call the `is_valid_tx(tx_dict)` function with the transaction json (tx_dict) as the argument.
